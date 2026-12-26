@@ -1,0 +1,26 @@
+{
+  "name": "RexKills",
+  "repo": "rexsystems/RexKills",
+  "description": "Custom death messages for Paper, Purpur, and Folia",
+  "category": "gameplay",
+  "keywords": [
+    "deathmessages",
+    "kills",
+    "death",
+    "messages"
+  ],
+  "tags": [
+    "SUPPORTS_FOLIA"
+  ],
+  "files": [
+    {
+      "glob": "target/*.jar",
+      "platforms": [
+        "PAPER"
+      ]
+    }
+  ],
+  "min_versions": {
+    "PAPER": "1.21"
+  }
+}
